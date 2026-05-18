@@ -31,6 +31,9 @@ export const metadata: Metadata = {
     title: SITE_NAME,
     description: SITE_TAGLINE,
   },
+  verification: {
+    google: "Qfluv-eSW-lZsby88xm0fEqUoaw52jnhiXx_DbHqYr4",
+  },
 };
 
 export const viewport: Viewport = {
